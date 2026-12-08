@@ -1,0 +1,70 @@
+/* ISM Dashboard — admin styles */
+
+.ismd-admin-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 16px;
+	margin-top: 12px;
+}
+
+.ismd-admin-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 20px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.ismd-admin-card h2 {
+	margin-top: 0;
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	color: #50575e;
+}
+
+.ismd-admin-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+.ismd-pill {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.ismd-pill-up { background: #e5f5ec; color: #116932; }
+.ismd-pill-down { background: #fbeaea; color: #8a1f1f; }
+.ismd-pill-warn { background: #fdf4e0; color: #8a6116; }
+
+.ismd-test-result { margin-left: 8px; font-size: 12px; }
+.ismd-test-result.is-ok { color: #116932; }
+.ismd-test-result.is-fail { color: #b32d2e; }
+
+.ismd-mono { font-family: Consolas, Monaco, monospace; font-size: 12px; }
+
+.ismd-docs details {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	margin-bottom: 10px;
+	padding: 8px 14px;
+}
+
+.ismd-docs summary { cursor: pointer; padding: 6px 0; }
+
+.ismd-doc-body {
+	max-height: 420px;
+	overflow: auto;
+	border-top: 1px solid #eee;
+	margin-top: 6px;
+	padding-top: 8px;
+	white-space: pre-wrap;
+	font-size: 13px;
+	line-height: 1.5;
+}
