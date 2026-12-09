@@ -494,8 +494,9 @@ final class ISM_Admin {
 		<?php echo '</form>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 
 		echo '<h2>' . esc_html__( 'News sources', 'indian-stock-market-live-dashboard' ) . '</h2>';
-		<form method="post">
-			<?php wp_nonce_field( 'ismd_settings', 'ismd_nonce' ); ?>
+		echo '<form method="post">';
+		?>
+		<?php wp_nonce_field( 'ismd_settings', 'ismd_nonce' ); ?>
 			<input type="hidden" name="ismd_action" value="save_news" />
 			<table class="form-table" role="presentation">
 				<tr><th><label for="ni"><?php esc_html_e( 'News items shown', 'indian-stock-market-live-dashboard' ); ?></label></th>
