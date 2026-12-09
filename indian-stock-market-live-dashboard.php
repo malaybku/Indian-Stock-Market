@@ -1,12 +1,13 @@
 <?php
 /**
  * Plugin Name:       Indian Stock Market Live Dashboard
- * Plugin URI:        https://example.com/indian-stock-market-live-dashboard
+ * Plugin URI:        https://malayphotography.in
  * Description:       A professional Indian stock market information and analysis platform for WordPress. NSE & BSE indices, live/delayed quotes, interactive charts, screeners, fundamentals, research signals, watchlists and market news — powered by a pluggable market-data provider system.
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      8.1
- * Author:            ISM Dashboard Team
+ * Author:            Malay Karmakar
+ * Author URI:        https://malayphotography.in
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       indian-stock-market-live-dashboard
