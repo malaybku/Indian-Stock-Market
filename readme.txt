@@ -1,5 +1,5 @@
 === Indian Stock Market Live Dashboard ===
-Contributors: ismdashboard
+Contributors: malaykarmakar
 Tags: stock market, nse, bse, nifty, sensex, stocks, charts, screener, watchlist
 Requires at least: 6.0
 Tested up to: 6.7
